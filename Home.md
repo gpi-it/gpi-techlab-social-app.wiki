@@ -51,10 +51,10 @@ The idea of GPI Social is to make it easier for the staff of Green Peace to shar
 * Web app: browser, just website
 * Progressive web app: browser with mobile features extension
 * Hybrid app: mobile app based on browser technologies:
-* * If we go for it, it's only HTML, SCSS and JavaScript, no need to spend weeks on learning something new
-* * We can test the website before wrapping it into an app
-* * Compatible with Ios and Android
-* * ’m already acquainted with ionic.
+* If we go for it, it's only HTML, SCSS and JavaScript, no need to spend weeks on learning something new
+* We can test the website before wrapping it into an app
+* Compatible with Ios and Android
+* ’m already acquainted with ionic.
 
 
 ## **Tools**
