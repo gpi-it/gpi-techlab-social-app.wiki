@@ -1,0 +1,88 @@
+▒▒▒▒▒▒▒█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█
+▒▒▒▒▒▒▒█░▒▒▒▒▒▒▒▓▒▒▓▒▒▒▒▒▒▒░█
+▒▒▒▒▒▒▒█░▒▒▓▒▒▒▒▒▒▒▒▒▄▄▒▓▒▒░█░▄▄
+▒▒▄▀▀▄▄█░▒▒▒▒▒▒▓▒▒▒▒█░░▀▄▄▄▄▄▀░░█
+▒▒█░░░░█░▒▒▒▒▒▒▒▒▒▒▒█░░░░░░░░░░░█
+▒▒▒▀▀▄▄█░▒▒▒▒▓▒▒▒▓▒█░░░█▒░░░░█▒░░█                PROJEKT’sssss
+▒▒▒▒▒▒▒█░▒▓▒▒▒▒▓▒▒▒█░░░░░░░▀░░░░░█
+▒▒▒▒▒▄▄█░▒▒▒▓▒▒▒▒▒▒▒█░░█▄▄█▄▄█░░█
+▒▒▒▒█░░░█▄▄▄▄▄▄▄▄▄▄█░█▄▄▄▄▄▄▄▄▄█
+▒▒▒▒█▄▄█░░█▄▄█░░░░░░█▄▄█░░█▄▄█
+
+
+**GPI Social app**
+_**Create an app specifically for GPI staff.**_
+
+**Documentation:**
+https://www.sitepoint.com/native-vs-hybrid-app-development/
+https://facebook.github.io/react-native/
+https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
+https://flutter.dev/
+https://facebook.github.io/react-native/
+
+
+**Doubts, questions, inquiries, hesitations, uncertainties:**
+* Cost
+* Transition from existing tools (G Groups) to the app
+* Back end/database/users management
+* How many potential users
+* Who involved
+* Authentication: greenpeace.org only?
+* Security
+* Alternatives
+* Reuse a code
+* Survey
+* Part of TechLab?
+* no linking to fb, tw ….
+* Communicate the project
+
+**Plan**
+
+
+**Details**
+The idea of GPI Social is to make it easier for the staff of Green Peace to share some news. If someone wants to get rid of something, instead of throwing it away, it could be reused by someone else. Also, people often look for an accommodation to rent or lease for a couple of days/weeks/months. For now, it is not quite convenient to find who wants or gives what, when… Let’s have a proper app that can serve as a platform to connect everyone from GPI. 
+
+**Core Features**
+* Log in with GreenPeace account (may reuse the same as protest app).
+* Post feeds
+* Manage items to sell/give/exchange, add pictures
+* Comment or send an email
+* Notifications
+* Calendar for booking an accommodation
+
+**Content**
+* Accomodation: renting
+* Requesting a service or a good (tickets, books, boxes, bikes)
+* Selling or giving away a service or a good
+* Dog, cat and plant sitting
+* Travel: sometimes people ask if someone can take something to somewhere
+* Events: actions in Holland
+
+Platform
+* Wordpress / google site / other tools GP is using?
+* Web app: browser, just website
+* Progressive web app: browser with mobile features extension
+* Hybrid app: mobile app based on browser technologies:
+* * If we go for it, it's only HTML, SCSS and JavaScript, no need to spend weeks on learning something new
+* * We can test the website before wrapping it into an app
+* * Compatible with Ios and Android
+* * ’m already acquainted with ionic.
+
+
+Tools
+* UI
+* Back end
+* Networking
+
+Ideas
+* https://www.facebook.com/
+* https://www.marktplaats.nl/ filters, search bar, posts design
+
+
+Requirements
+UX:
+
+UI: colors, font, background
+
+Potentially garbage:
+Integrate the Google Calendar?
