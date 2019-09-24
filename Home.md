@@ -54,7 +54,7 @@ The idea of GPI Social is to make it easier for the staff of Green Peace to shar
 * If we go for it, it's only HTML, SCSS and JavaScript, no need to spend weeks on learning something new
 * We can test the website before wrapping it into an app
 * Compatible with Ios and Android
-* ’m already acquainted with ionic.
+* I’m already acquainted with ionic.
 
 
 ## **Tools**
