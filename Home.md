@@ -1,5 +1,27 @@
 # GPI Social app
-## Create an app specifically for GPI staff.
+## Create an app specifically for GPI staff
+
+### User profile
+Who is going to use the app?
+Green Peace International staff whatever the type of contract. The app would put everyone at the same position of just being a member of GPI. Basically, everyone with an active GP email account can sign in.
+
+### Purpose
+What do we want to achieve?
+As for the multiple platforms, tools, websites the GPI staff is using it would be much easier to pack them into one mobile app. So instead of spreading people on different platforms, they will be able to interact with each other. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development.
+
+### The app's jobs
+What the app can enable to do?
+This app would ease the interactivity between every members of the office for social events, communication etc...
+An item to sell or to give away, a request, planning an event, ... The visibility of the social life of GPI, this app would increase.
+
+### User Requirements
+User-friendly.
+One or two core-features.
+Connect with GP credentials.
+
+### Technical Requirements
+Available on iOS and Android for free.
+
 
 ## **Documentation:**
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
