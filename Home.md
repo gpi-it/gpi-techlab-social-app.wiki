@@ -2,11 +2,11 @@
 _**Create an app specifically for GPI staff.**_
 
 **Documentation:**
-https://www.sitepoint.com/native-vs-hybrid-app-development/
-https://facebook.github.io/react-native/
-https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
-https://flutter.dev/
-https://facebook.github.io/react-native/
+* https://www.sitepoint.com/native-vs-hybrid-app-development/
+* https://facebook.github.io/react-native/
+* https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
+* https://flutter.dev/
+* https://facebook.github.io/react-native/
 
 
 **Doubts, questions, inquiries, hesitations, uncertainties:**
