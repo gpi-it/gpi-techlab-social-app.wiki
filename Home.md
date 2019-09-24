@@ -21,7 +21,7 @@ Connect with GP credentials.
 
 ### Technical Requirements
 Available on iOS and Android for free.
-
+MacOs for XCode?
 
 ## **Documentation:**
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
