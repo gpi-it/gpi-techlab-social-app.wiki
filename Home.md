@@ -3,7 +3,7 @@
 
 ### User profile
 Who is going to use the app?
-Green Peace International staff whatever the type of contract. The app would put everyone at the same position of just being a member of GPI. Basically, everyone with an active GP email account can sign in.
+The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in.
 
 ### Purpose
 What do we want to achieve?
