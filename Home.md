@@ -21,14 +21,14 @@ Connect with GP credentials.
 
 ### Technical Requirements
 Available on iOS and Android for free.
-MacOs for XCode?
+
 
 ## **Documentation:**
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
 * https://facebook.github.io/react-native/
 * https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
 * https://flutter.dev/
-* https://facebook.github.io/react-native/
+* https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
 
 
 ## **Doubts, questions, inquiries, hesitations, uncertainties:**
