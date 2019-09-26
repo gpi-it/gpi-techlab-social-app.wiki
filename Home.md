@@ -1,6 +1,6 @@
 # GPI Social app
-## Create an app specifically for GPI staff
 
+## The app in a nutshell
 ### Who will use the app?
 The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same for each of them.
 
@@ -25,12 +25,32 @@ An item to sell or to give away, a request, planning an event; these are some ex
 * Analytics?
 * Third-party software?
 
-## **Documentation:**
-* https://www.sitepoint.com/native-vs-hybrid-app-development/
-* https://facebook.github.io/react-native/
-* https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
-* https://flutter.dev/
-* https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
+
+## More details
+###  **Plan**
+First step: Decision about the framework, schedule, features...
+Second step: Learning the framework and starting to build the app
+
+###  **Core Features**
+* Log in with GreenPeace account (may reuse the same as protest app).
+* Post feeds
+* Manage items to sell/give/exchange, add pictures
+* Comment or send an email
+* Notifications
+* Calendar for booking an accommodation
+
+###  **Content**
+* Accomodation: renting
+* Requesting a service or a good (tickets, books, boxes, bikes)
+* Selling or giving away a service or a good
+* Dog, cat and plant sitting
+* Travel: sometimes people ask if someone can take something to somewhere
+* Events: actions in Holland
+
+#### **Tools**
+* UI: Ionic, React Native or Flutter
+* Back end: Firebase, GCP
+* Networking
 
 ## **Doubts, questions, inquiries, hesitations, uncertainties:**
 * Cost
@@ -49,33 +69,12 @@ An item to sell or to give away, a request, planning an event; these are some ex
 * no linking to fb, tw ….
 * Communicate the project
 
-## **Plan**
-First step: Decision about the framework, schedule, features...
-Second step: Learning the framework and starting to build the app
-
-## **Details**
-The idea of GPI Social is to make it easier for the staff of Green Peace to share some news. If someone wants to get rid of something, instead of throwing it away, it could be reused by someone else. Also, people often look for an accommodation to rent or lease for a couple of days/weeks/months. For now, it is not quite convenient to find who wants or gives what, when… Let’s have a proper app that can serve as a platform to connect everyone from GPI. 
-
-## **Core Features**
-* Log in with GreenPeace account (may reuse the same as protest app).
-* Post feeds
-* Manage items to sell/give/exchange, add pictures
-* Comment or send an email
-* Notifications
-* Calendar for booking an accommodation
-
-## **Content**
-* Accomodation: renting
-* Requesting a service or a good (tickets, books, boxes, bikes)
-* Selling or giving away a service or a good
-* Dog, cat and plant sitting
-* Travel: sometimes people ask if someone can take something to somewhere
-* Events: actions in Holland
-
-## **Tools**
-* UI: Ionic, React Native or Flutter
-* Back end: Firebase, GCP
-* Networking
+### **Documentation:**
+* https://www.sitepoint.com/native-vs-hybrid-app-development/
+* https://facebook.github.io/react-native/
+* https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
+* https://flutter.dev/
+* https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
 
 ## **Ideas**
 * https://www.facebook.com/
