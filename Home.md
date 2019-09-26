@@ -2,14 +2,14 @@
 ## Create an app specifically for GPI staff
 
 ### Who will use the app?
-The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same each of them.
+The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same for each of them.
 
 ### Ok but, what the app for?
-As a consequences of using multiple platforms, tools, websites the GPI staff; it would be much easier to pack them into one mobile app. So instead of spreading people, they will be able to interact with each other from one app. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development. Mobile app allows fast and easy way to use tools rather than jumping from websites.
+As a consequences of using multiple platforms, tools, websites by GPI staff; it would be much easier to pack them into one mobile app. So instead of spreading people, they will be able to interact with each other from one app. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development. Mobile app allows fast and easy way to use tools rather than jumping from one website to another.
 
 ### What tasks does it perform?
 This app would ease the interactivity between every members of the office for social events, communication etc...
-An item to sell or to give away, a request, planning an event; are some examples of what the user will be able to do using the app. The visibility of the social life of GPI, this app would increase.
+An item to sell or to give away, a request, planning an event; these are some examples of what the user will be able to do using the app. The visibility of the social life of GPI, this app would increase.
 
 ### User Requirements
 User-friendly, simple to use.
