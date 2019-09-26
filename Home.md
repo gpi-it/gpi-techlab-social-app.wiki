@@ -12,18 +12,18 @@ This app would ease the interactivity between every members of the office for so
 An item to sell or to give away, a request, planning an event; these are some examples of what the user will be able to do using the app. The visibility of the social life of GPI, this app would increase.
 
 ### User Requirements
-User-friendly, simple to use.
-One main core-feature.
-Connect with GP credentials.
-Available for iOS and Android.
+* User-friendly, simple to use.
+* One main core-feature.
+* Connect with GP credentials.
+* Available for iOS and Android.
 
 ### Technical Requirements
-Available on iOS and Android (cross-platform framework)
-Database, server, APIs, services
-Maintenance
-Networking
-Analytics?
-Third-party software?
+* Available on iOS and Android (cross-platform framework)
+* Database, server, APIs, services
+* Maintenance
+* Networking
+* Analytics?
+* Third-party software?
 
 ## **Documentation:**
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
@@ -70,16 +70,6 @@ The idea of GPI Social is to make it easier for the staff of Green Peace to shar
 * Dog, cat and plant sitting
 * Travel: sometimes people ask if someone can take something to somewhere
 * Events: actions in Holland
-
-## **Platform**
-* Wordpress / google site / other tools GP is using?
-* Web app: browser, just website
-* Progressive web app: browser with mobile features extension
-* Hybrid app: mobile app based on browser technologies:
-* If we go for it, it's only HTML, SCSS and JavaScript, no need to spend weeks on learning something new
-* We can test the website before wrapping it into an app
-* Compatible with Ios and Android
-* I’m already acquainted with ionic.
 
 ## **Tools**
 * UI: Ionic, React Native or Flutter
