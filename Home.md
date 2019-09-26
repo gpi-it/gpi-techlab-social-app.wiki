@@ -47,12 +47,12 @@ Second step: Learning the framework and starting to build the app
 * Travel: sometimes people ask if someone can take something to somewhere
 * Events: actions in Holland
 
-#### **Tools**
+### **Tools**
 * UI: Ionic, React Native or Flutter
 * Back end: Firebase, GCP
 * Networking
 
-## **Doubts, questions, inquiries, hesitations, uncertainties:**
+###  **Doubts, questions, inquiries, hesitations, uncertainties:**
 * Cost
 * Transition from existing tools (G Groups) to the app
 * Back end/database/users management
@@ -69,13 +69,13 @@ Second step: Learning the framework and starting to build the app
 * no linking to fb, tw ….
 * Communicate the project
 
-### **Documentation:**
+###  **Documentation:**
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
 * https://facebook.github.io/react-native/
 * https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
 * https://flutter.dev/
 * https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
 
-## **Ideas**
+###  **Ideas**
 * https://www.facebook.com/
 * https://www.marktplaats.nl/ filters, search bar, posts design
