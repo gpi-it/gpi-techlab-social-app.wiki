@@ -50,7 +50,8 @@ An item to sell or to give away, a request, planning an event; these are some ex
 * Communicate the project
 
 ## **Plan**
-
+First step: Decision about the framework, schedule, features...
+Second step: Learning the framework and starting to build the app
 
 ## **Details**
 The idea of GPI Social is to make it easier for the staff of Green Peace to share some news. If someone wants to get rid of something, instead of throwing it away, it could be reused by someone else. Also, people often look for an accommodation to rent or lease for a couple of days/weeks/months. For now, it is not quite convenient to find who wants or gives what, when… Let’s have a proper app that can serve as a platform to connect everyone from GPI. 
