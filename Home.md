@@ -1,27 +1,29 @@
 # GPI Social app
 ## Create an app specifically for GPI staff
 
-### User profile
-Who is going to use the app?
-The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in.
+### Who will use the app?
+The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same each of them.
 
-### Purpose
-What do we want to achieve?
-As for the multiple platforms, tools, websites the GPI staff is using it would be much easier to pack them into one mobile app. So instead of spreading people on different platforms, they will be able to interact with each other. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development.
+### Ok but, what the app for?
+As a consequences of using multiple platforms, tools, websites the GPI staff; it would be much easier to pack them into one mobile app. So instead of spreading people, they will be able to interact with each other from one app. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development. Mobile app allows fast and easy way to use tools rather than jumping from websites.
 
-### The app's jobs
-What the app can enable to do?
+### What tasks does it perform?
 This app would ease the interactivity between every members of the office for social events, communication etc...
-An item to sell or to give away, a request, planning an event, ... The visibility of the social life of GPI, this app would increase.
+An item to sell or to give away, a request, planning an event; are some examples of what the user will be able to do using the app. The visibility of the social life of GPI, this app would increase.
 
 ### User Requirements
-User-friendly.
-One or two core-features.
+User-friendly, simple to use.
+One main core-feature.
 Connect with GP credentials.
+Available for iOS and Android.
 
 ### Technical Requirements
-Available on iOS and Android for free.
-
+Available on iOS and Android (cross-platform framework)
+Database, server, APIs, services
+Maintenance
+Networking
+Analytics?
+Third-party software?
 
 ## **Documentation:**
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
@@ -29,7 +31,6 @@ Available on iOS and Android for free.
 * https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
 * https://flutter.dev/
 * https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
-
 
 ## **Doubts, questions, inquiries, hesitations, uncertainties:**
 * Cost
@@ -39,9 +40,11 @@ Available on iOS and Android for free.
 * Who involved
 * Authentication: greenpeace.org only?
 * Security
+* Mobile versions? Both website and mobile?
 * Alternatives
 * Reuse a code
 * Survey
+* Test parties
 * Part of TechLab?
 * no linking to fb, tw ….
 * Communicate the project
@@ -78,21 +81,11 @@ The idea of GPI Social is to make it easier for the staff of Green Peace to shar
 * Compatible with Ios and Android
 * I’m already acquainted with ionic.
 
-
 ## **Tools**
-* UI
-* Back end
+* UI: Ionic, React Native or Flutter
+* Back end: Firebase, GCP
 * Networking
 
 ## **Ideas**
 * https://www.facebook.com/
 * https://www.marktplaats.nl/ filters, search bar, posts design
-
-
-## **Requirements**
-UX:
-
-UI: colors, font, background
-
-Potentially garbage:
-Integrate the Google Calendar?
