@@ -28,8 +28,17 @@ An item to sell or to give away, a request, planning an event; these are some ex
 
 ## More details
 ###  **Plan**
-First step: Decision about the framework, schedule, features...
-Second step: Learning the framework and starting to build the app
+Start date: 24th September
+
+Launching the projects up: 2 weeks (frameworks, docs, platforms...)
+Learning-curve expectation: 2 months (learning the framework and its language)
+App development: 3 month (hard coding)
+Testing:
+Implementation:
+
+End date: not available
+
+Catch-up meeting every week.
 
 ###  **Core Features**
 * Log in with GreenPeace account (may reuse the same as protest app).
@@ -48,9 +57,10 @@ Second step: Learning the framework and starting to build the app
 * Events: actions in Holland
 
 ### **Tools**
-* UI: Ionic, React Native or Flutter
-* Back end: Firebase, GCP
-* Networking
+* UI: [Flutter](https://flutter.dev/)
+* Back end:
+* Hosting:
+
 
 ###  **Doubts, questions, inquiries, hesitations, uncertainties:**
 * Cost
@@ -70,8 +80,11 @@ Second step: Learning the framework and starting to build the app
 * Communicate the project
 
 ###  **Documentation:**
+Frameworks assessment:
+* https://facebook.github.io/react-native/
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
 * https://facebook.github.io/react-native/
+* https://ionicframework.com/
 * https://stackoverflow.com/questions/57614691/cordova-or-ionic-for-write-read-files-on-android
 * https://flutter.dev/
 * https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
