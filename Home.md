@@ -1,24 +1,5 @@
 # GPI Social app
 
-###  **Questions to solve**
-Organization:
-* Cost
-* Survey the staff
-* Analyze the potential users
-* Team members and roles
-* Open to contributors
-
-Technical:
-* Google, Apple developer accounts?
-* Flowchart
-* Open source
-* Operating systems versions
-* Transfer data from existing tools (G Groups) to the app
-* Back end/database/users management
-* Authentication: greenpeace.org only?
-* Security
-* Website along with the app?
-
 
 ## The app in a nutshell
 ### Who will use the app?
@@ -54,6 +35,25 @@ An item to sell or to give away, a request for an accommodation, planning an eve
 
 
 ## Overview
+
+###  **Questions to solve**
+Organization:
+* Cost
+* Survey the staff
+* Analyze the potential users
+* Team members and roles
+* Open to contributors
+
+Technical:
+* Google, Apple developer accounts?
+* Flowchart
+* Open source
+* Operating systems versions
+* Transfer data from existing tools (G Groups) to the app
+* Back end/database/users management
+* Authentication: greenpeace.org only?
+* Security
+* Website along with the app?
 ###  **Organization**
 **Start date: 24th September**
 
