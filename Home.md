@@ -1,5 +1,25 @@
 # GPI Social app
 
+###  **Questions to solve**
+Organization:
+* Cost
+* Survey the staff
+* Analyze the potential users
+* Team members and roles
+* Open to contributors
+
+Technical:
+* Google, Apple developer accounts?
+* Flowchart
+* Open source
+* Operating systems versions
+* Transfer data from existing tools (G Groups) to the app
+* Back end/database/users management
+* Authentication: greenpeace.org only?
+* Security
+* Website along with the app?
+
+
 ## The app in a nutshell
 ### Who will use the app?
 The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same for each of them.
@@ -22,20 +42,20 @@ An item to sell or to give away, a request for an accommodation, planning an eve
 
 
 ### Technical Requirements
-* XCode and Android Studio
-* Database
-* Server
-* APIs and services
-* Maintenance
-* Networking
-* Analytics?
-* Third-party software?
+* Platform: iOS (v:) and Androïd (v:).
+* Framework: Flutter (based on Dart).
+* Database:.
+* Server:.
+* APIs and services:.
+* Networking:.
+* Analytics:.
+* Third-party software:.
 
 
 
-## More details
-###  **Plan**
-****Start date: 24th September
+## Overview
+###  **Organization**
+**Start date: 24th September**
 
 * Launching the project: 2 weeks (frameworks, docs, platforms...).
 * Learning-curve expectation: 2 months (learning the framework and its language).
@@ -45,50 +65,44 @@ An item to sell or to give away, a request for an accommodation, planning an eve
 * 2nd Testing and resolving problems (if needed):.
 * Implementation:.
 
-****End date: N/A
+**End date: N/A**
 
-**Catch-up meeting every week.
+**Catch-up meetings:.
+
+* Maintenance and support:.
+* Team members:.
+* Budget:.
+
+* Particular constraints:
 
 
 ###  **Core Features**
-* Log in with GreenPeace account (may reuse the same as protest app).
-* Post feeds
-* Manage items to sell/give/exchange, add pictures
-* Comment or send an email
-* Notifications
-* Calendar for booking an accommodation
+* Log in with GreenPeace domain
+* Navigation of the items
+* Uploading images
+* Social Feeds: messages, comments
+* Booking systems
+* Add / Manage items
+* Push notifications
+* Calendar integrations
 
 
 ###  **Content**
-* Accomodation: renting
+* Accomodation: renting a flat
 * Requesting a service or a good (tickets, books, boxes, bikes)
 * Selling or giving away a service or a good
 * Dog, cat and plant sitting
 * Travel: sometimes people ask if someone can take something to somewhere
 * Events: actions in Holland
 
+
 ### **Tools**
 * UI: [Flutter](https://flutter.dev/)
-* Back end:
-* Hosting:
+* Collaboration: Github.
+* Communication: Telegram, Google chat, Gmail.
+* Back end:.
+* Hosting:.
 
-
-###  **Doubts, questions, inquiries, hesitations, uncertainties:**
-* Cost
-* Transition from existing tools (G Groups) to the app
-* Back end/database/users management
-* How many potential users
-* Who involved
-* Authentication: greenpeace.org only?
-* Security
-* Mobile versions? Both website and mobile?
-* Alternatives
-* Reuse a code
-* Survey
-* Test parties
-* Part of TechLab?
-* no linking to fb, tw ….
-* Communicate the project
 
 ###  **Documentation:**
 Frameworks assessment:
@@ -100,6 +114,3 @@ Frameworks assessment:
 * https://flutter.dev/
 * https://codeburst.io/react-native-vs-ionic-vs-flutter-comparison-of-top-cross-platform-app-development-tools-71c8011309ac
 
-###  **Ideas**
-* https://www.facebook.com/
-* https://www.marktplaats.nl/ filters, search bar, posts design
