@@ -4,12 +4,15 @@
 ### Who will use the app?
 The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same for each of them.
 
+
 ### Ok but, what the app for?
-As a consequences of using multiple platforms, tools, websites by GPI staff; it would be much easier to pack them into one mobile app. So instead of spreading people, they will be able to interact with each other from one app. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development. Mobile app allows fast and easy way to use tools rather than jumping from one website to another.
+The GPI staff is currently using different tools, such as Google Groups, to communicate about social event. It would be much easier to pack these tools into one mobile app. So instead of spreading people to several tools, the app will make it possible for the staff to interact with each other in one place. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development.
+
 
 ### What tasks does it perform?
 This app would ease the interactivity between every members of the office for social events, communication etc...
-An item to sell or to give away, a request, planning an event; these are some examples of what the user will be able to do using the app. The visibility of the social life of GPI, this app would increase.
+An item to sell or to give away, a request for an accommodation, planning an event; these are some examples of what the user will be able to do using the app. Basically, it would be possible to perform the same actions as the staff did before. The visibility of the social life of GPI, this app would increase. 
+
 
 ### User Requirements
 * User-friendly, simple to use.
@@ -17,28 +20,35 @@ An item to sell or to give away, a request, planning an event; these are some ex
 * Connect with GP credentials.
 * Available for iOS and Android.
 
+
 ### Technical Requirements
-* Available on iOS and Android (cross-platform framework)
-* Database, server, APIs, services
+* XCode and Android Studio
+* Database
+* Server
+* APIs and services
 * Maintenance
 * Networking
 * Analytics?
 * Third-party software?
 
 
+
 ## More details
 ###  **Plan**
-Start date: 24th September
+****Start date: 24th September
 
-Launching the projects up: 2 weeks (frameworks, docs, platforms...)
-Learning-curve expectation: 2 months (learning the framework and its language)
-App development: 3 month (hard coding)
-Testing:
-Implementation:
+* Launching the project: 2 weeks (frameworks, docs, platforms...).
+* Learning-curve expectation: 2 months (learning the framework and its language).
+* App development: 1 month (hard coding) for the core feature.
+* Testing and feedback:.
+* Resolving problems (if nedded):.
+* 2nd Testing and resolving problems (if needed):.
+* Implementation:.
 
-End date: not available
+****End date: N/A
 
-Catch-up meeting every week.
+**Catch-up meeting every week.
+
 
 ###  **Core Features**
 * Log in with GreenPeace account (may reuse the same as protest app).
@@ -47,6 +57,7 @@ Catch-up meeting every week.
 * Comment or send an email
 * Notifications
 * Calendar for booking an accommodation
+
 
 ###  **Content**
 * Accomodation: renting
