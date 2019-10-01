@@ -1,25 +1,25 @@
-## The app in a nutshell
-### Who will use the app?
+# The app in a nutshell
+## Who will use the app?
 The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same for each of them.
 
 
-### Ok but, what the app for?
+## Ok but, what the app for?
 The GPI staff is currently using different tools, such as Google Groups, to communicate about social event. It would be much easier to pack these tools into one mobile app. So instead of spreading people to several tools, the app will make it possible for the staff to interact with each other in one place. This is also the opportunity to explore new technologies for the IT department, increasing our knowledge in mobile app development.
 
 
-### What tasks does it perform?
+## What tasks does it perform?
 This app would ease the interactivity between every members of the office for social events, communication etc...
 An item to sell or to give away, a request for an accommodation, planning an event; these are some examples of what the user will be able to do using the app. Basically, it would be possible to perform the same actions as the staff did before. The visibility of the social life of GPI, this app would increase. 
 
 
-### User Requirements
+## User Requirements
 * User-friendly, simple to use.
 * One main core-feature.
 * Connect with GP credentials.
 * Available for iOS and Android.
 
 
-### Technical Requirements
+## Technical Requirements
 * Platform: iOS (v:) and Androïd (v:).
 * Framework: Flutter (based on Dart).
 * Database:.
@@ -31,17 +31,17 @@ An item to sell or to give away, a request for an accommodation, planning an eve
 
 
 
-## Overview
+# Overview
 
-###  **Questions to solve**
-Organization:
+##  **Questions to solve**
+### Organization:
 * Cost
 * Survey the staff
 * Analyze the potential users
 * Team members and roles
 * Open to contributors
 
-Technical:
+### Technical:
 * Google, Apple developer accounts?
 * Flowchart
 * Open source
@@ -51,14 +51,23 @@ Technical:
 * Authentication: greenpeace.org only?
 * Security
 * Website along with the app?
-###  **Organization**
+
+##  **Organization**
+### Resources
+* Team members: Basile, King and Cliodhna.
+* Maintenance and support:.
+* Budget: 0 (for now).
+
+* Particular constraints: new language (Dart).
+
+### Plan
 **Start date: 24th September**
 
 * Launching the project: 2 weeks (frameworks, docs, platforms...).
-* Learning-curve expectation: 2 months (learning the framework and its language).
+* Learning: 2 months (learning the framework and its language).
 * App development: 1 month (hard coding) for the core feature.
 * Testing and feedback:.
-* Resolving problems (if nedded):.
+* Resolving problems (if needed):.
 * 2nd Testing and resolving problems (if needed):.
 * Implementation:.
 
@@ -67,15 +76,7 @@ Technical:
 **End date: N/A**
 
 
-
-* Team members: Basile, King and Cliodhna.
-* Maintenance and support:.
-* Budget: 0 (for now).
-
-* Particular constraints: new language (Dart).
-
-
-###  **Core Features**
+##  **Core Features**
 * Log in with GreenPeace domain
 * Uploading images
 * Social Feeds: messages, comments
@@ -86,14 +87,14 @@ Technical:
 * Calendar integrations
 
 
-###  **Content**
+##  **Content**
 * Accommodation: renting a flat; dog, cat and plant sitting.
 * Requesting a service or a good (tickets, books, boxes, bikes).
 * Selling or giving away a service or a good.
 * Events.
 
 
-### **Tools**
+## **Tools**
 * UI: [Flutter](https://flutter.dev/)
 * Collaboration: Github.
 * Communication: Telegram, Google chat, Gmail.
@@ -101,7 +102,7 @@ Technical:
 * Hosting:.
 
 
-###  **Documentation:**
+##  **Documentation:**
 Frameworks assessment:
 * https://facebook.github.io/react-native/
 * https://www.sitepoint.com/native-vs-hybrid-app-development/
