@@ -62,35 +62,35 @@ Technical:
 * 2nd Testing and resolving problems (if needed):.
 * Implementation:.
 
-**End date: N/A**
-
 **Catch-up meetings:.
 
-* Maintenance and support:.
-* Team members:.
-* Budget:.
+**End date: N/A**
 
-* Particular constraints:
+
+
+* Team members: Basile, King and Cliodhna.
+* Maintenance and support:.
+* Budget: 0 (for now).
+
+* Particular constraints: new language (Dart).
 
 
 ###  **Core Features**
 * Log in with GreenPeace domain
-* Navigation of the items
 * Uploading images
 * Social Feeds: messages, comments
-* Booking systems
+* Booking systems (Accommodation)
 * Add / Manage items
+* Navigation / search of the items
 * Push notifications
 * Calendar integrations
 
 
 ###  **Content**
-* Accomodation: renting a flat
-* Requesting a service or a good (tickets, books, boxes, bikes)
-* Selling or giving away a service or a good
-* Dog, cat and plant sitting
-* Travel: sometimes people ask if someone can take something to somewhere
-* Events: actions in Holland
+* Accommodation: renting a flat; dog, cat and plant sitting.
+* Requesting a service or a good (tickets, books, boxes, bikes).
+* Selling or giving away a service or a good.
+* Events.
 
 
 ### **Tools**
