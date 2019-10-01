@@ -1,6 +1,3 @@
-# GPI Social app
-
-
 ## The app in a nutshell
 ### Who will use the app?
 The mobile app is intended to be used by the Green Peace International staff whatever the type of contract. Basically, everyone with an active Green Peace email account can sign in. The user type should be the same for each of them.
